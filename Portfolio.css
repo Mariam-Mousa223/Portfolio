@@ -159,8 +159,10 @@ nav {
 
 /* ===== Cards ===== */
 .card {
+    --card-pad: 25px;
     background: var(--card-bg);
-    padding: 25px;
+    padding: var(--card-pad);
+    overflow: hidden;
     border-radius: 12px;
     border: 1px solid rgba(56, 189, 248, 0.4);
     display: flex;
@@ -225,6 +227,28 @@ ul {
 li {
     margin-bottom: 10px;
     line-height: 1.5;
+}
+
+/* ===== صورة المشروع داخل الكارت ===== */
+.card-img-link {
+    display: block;
+    margin: calc(var(--card-pad) * -1) calc(var(--card-pad) * -1) 16px;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+}
+
+.card-img-link img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .card-img-link img {
+    transform: scale(1.05);
 }
 
 /* ===== Skills table ===== */
@@ -404,14 +428,46 @@ body {
     }
 }
 
-/* موبايل صغير */
-@media (max-width: 480px) {
+/* موبايل: كارتين في الصف */
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    /* الكارت الوحيد في الجريد (زي Certified Credentials) ياخد العرض كله */
+    .grid .card:only-child {
+        grid-column: 1 / -1;
+    }
+
     .card {
-        padding: 18px;
+        --card-pad: 12px;
+    }
+
+    .card-img-link {
+        margin-bottom: 10px;
     }
 
     .card h3 {
-        font-size: 1.1rem;
+        font-size: 0.95rem;
+        margin-bottom: 8px;
+    }
+
+    .card p {
+        font-size: 0.78rem;
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+
+    .tech-tag {
+        font-size: 0.68rem;
+        padding: 3px 8px;
+        margin-bottom: 8px;
+    }
+
+    .btn {
+        font-size: 0.8rem;
+        margin-top: 6px;
     }
 
     .hero h1 {

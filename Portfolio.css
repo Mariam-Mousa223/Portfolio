@@ -167,7 +167,7 @@ nav {
     border: 1px solid rgba(56, 189, 248, 0.4);
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: flex-start;
     box-shadow: 0 0 15px rgba(56, 189, 248, 0.2);
     transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s;
 }
@@ -345,6 +345,199 @@ input:checked + .slider {
     z-index: 1;
 }
 
+/* ===== تحسينات الكروت: العناوين والأزرار على نفس الخط ===== */
+.card p {
+    flex-grow: 1;
+}
+
+.card h3 {
+    min-height: 2.6em;
+}
+
+.card .btn {
+    margin-top: auto;
+    align-self: flex-start;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 14px;
+}
+
+.tags .tech-tag {
+    margin: 0;
+}
+
+/* شارة Featured على أول 6 مشاريع */
+.card.featured .card-img-link {
+    position: relative;
+}
+
+.card.featured .card-img-link::after {
+    content: "Featured";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: rgba(2, 132, 199, 0.92);
+    color: #fff;
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    padding: 3px 9px;
+    border-radius: 20px;
+}
+
+/* ===== Hero ===== */
+.hero p.hero-role {
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 1.15rem;
+    margin-top: 8px;
+    letter-spacing: 0.3px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 26px;
+}
+
+.btn-solid,
+.btn-outline {
+    display: inline-block;
+    padding: 11px 24px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    text-shadow: none;
+    border: 2px solid var(--border-color);
+    transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-solid {
+    background: var(--border-color);
+    color: #0f172a;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--border-color);
+}
+
+.btn-solid:hover,
+.btn-outline:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 18px rgba(56, 189, 248, 0.5);
+}
+
+.btn-outline:hover {
+    background: var(--border-color);
+    color: #0f172a;
+}
+
+/* ===== Experience timeline ===== */
+.timeline {
+    margin-top: 25px;
+    border-left: 2px solid var(--border-color);
+    padding-left: 24px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 26px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -32px;
+    top: 6px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--border-color);
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.7);
+}
+
+.timeline-date {
+    display: inline-block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--border-color);
+    letter-spacing: 0.3px;
+}
+
+.timeline-item h3 {
+    margin: 4px 0 2px;
+    font-size: 1.1rem;
+    color: var(--text-color);
+}
+
+.timeline-org {
+    color: var(--border-color);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+}
+
+.timeline-item p {
+    color: var(--p-color);
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.timeline-item p.timeline-org {
+    color: var(--border-color);
+    margin: 0 0 6px;
+}
+
+.edu-grid {
+    margin-top: 10px;
+}
+
+.edu-grid .card h3 {
+    min-height: 0;
+}
+
+/* ===== Contact ===== */
+.contact-card {
+    margin-top: 20px;
+    align-items: flex-start;
+}
+
+.contact-intro {
+    margin-bottom: 18px;
+    flex-grow: 0;
+}
+
+.contact-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.contact-email {
+    margin-bottom: 0;
+    flex-grow: 0;
+    font-size: 0.9rem;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+    text-align: center;
+    padding: 26px 20px 34px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: var(--p-color);
+    font-size: 0.85rem;
+}
+
 /* =====================================================
    Responsive (لازم يفضل في آخر الملف)
    ===================================================== */
@@ -472,5 +665,60 @@ body {
 
     .hero h1 {
         font-size: 1.6rem;
+    }
+}
+
+/* ===== موبايل: تعديلات إضافية ===== */
+@media (max-width: 600px) {
+    .card h3 {
+        min-height: 0;
+    }
+
+    .edu-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tags {
+        gap: 4px;
+        margin-bottom: 8px;
+    }
+
+    .tags .tech-tag {
+        font-size: 0.64rem;
+        padding: 2px 7px;
+        margin: 0;
+    }
+
+    .card.featured .card-img-link::after {
+        top: 6px;
+        left: 6px;
+        font-size: 0.58rem;
+        padding: 2px 7px;
+    }
+
+    .hero-actions {
+        gap: 10px;
+    }
+
+    .btn-solid,
+    .btn-outline {
+        padding: 10px 18px;
+        font-size: 0.88rem;
+    }
+
+    .hero-role {
+        font-size: 1rem;
+    }
+
+    .timeline {
+        padding-left: 18px;
+    }
+
+    .timeline-item::before {
+        left: -26px;
+    }
+
+    .contact-buttons {
+        gap: 10px;
     }
 }

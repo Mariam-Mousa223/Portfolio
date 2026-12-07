@@ -3,8 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mariam Mousa | Portfolio</title>
+    <title>Mariam Mousa | Frontend Developer</title>
+    <meta name="description" content="Mariam Mousa, Frontend Developer and Information Systems student. Responsive web apps built with HTML, CSS, JavaScript, React, Firebase and WordPress.">
+    <meta name="author" content="Mariam Mousa">
+    <meta name="theme-color" content="#0f172a">
 
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mariam Mousa | Frontend Developer">
+    <meta property="og:description" content="Responsive web apps built with HTML, CSS, JavaScript, React, Firebase and WordPress. View my projects.">
+    <meta property="og:url" content="https://portfolio-mariam-mousa1.vercel.app/">
+    <meta property="og:image" content="https://portfolio-mariam-mousa1.vercel.app/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="stylesheet" href="Portfolio.css">
 </head>
 <body>
@@ -14,12 +25,13 @@
             <h2>Mariam Mousa</h2>
             <ul class="nav-links">
                 <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills & Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#project">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
                 <li>
                     <div class="theme-switch-wrapper">
-                        <label class="theme-switch" for="checkbox">
+                        <label class="theme-switch" for="checkbox" aria-label="Toggle light and dark theme">
                             <input type="checkbox" id="checkbox" />
                             <div class="slider">
                                 <span class="icon">🌙</span>
@@ -37,13 +49,19 @@
             <img src="Port.png" alt="Mariam Mousa Profile" class="hero-profile-img">
         </div>
         <h1>Mariam Mousa</h1>
-        <p>Information Systems Student & Passionate Web Developer. I bridge the gap between creative Front-End Web Development and modern web solutions. Skilled in building interactive web applications using JavaScript ES6+, Firebase Integration, and WordPress E-Commerce, combined with backend workflows in Python and certified training in Cybersecurity. I focus on crafting responsive, user-centric, and secure digital experiences.</p>
+        <p class="hero-role">Frontend Developer | Aspiring Full-Stack</p>
+        <p>Information Systems student at Cairo University. I build responsive, user-friendly web apps with JavaScript, React, Firebase, and WordPress.</p>
+        <div class="hero-actions">
+            <a class="btn-solid" href="#project">View My Work</a>
+            <a class="btn-outline" href="#contact">Contact Me</a>
+            <a class="btn-outline" href="Mariam-Mousa-CV.pdf" download>Download CV</a>
+        </div>
     </header>
 
     <div class="container">
 
         <section id="skills">
-            <h2 class="section-title">My Skills & Experience</h2>
+            <h2 class="section-title">My Skills</h2>
 
             <table class="skills-table">
                 <thead>
@@ -55,7 +73,7 @@
                 <tbody>
                     <tr>
                         <td><strong>Web Development</strong></td>
-                        <td>JavaScript (ES6+), DOM Manipulation, State Management & LocalStorage, Firebase (Authentication & Realtime Database), WordPress & E-Commerce, SEO Optimization, HTML5, CSS3, Responsive Web Design.</td>
+                        <td>JavaScript (ES6+), React.js & React Router, REST APIs, DOM Manipulation, State Management & LocalStorage, Firebase (Authentication & Firestore), WordPress & E-Commerce, SEO Optimization, HTML5, CSS3, Responsive Web Design.</td>
                     </tr>
                     <tr>
                         <td><strong>Programming</strong></td>
@@ -63,7 +81,7 @@
                     </tr>
                     <tr>
                         <td><strong>Productivity & Tools</strong></td>
-                        <td>GitHub, Microsoft Excel, Word Specialist, WordPress Block Editor.</td>
+                        <td>Git, GitHub, Vercel, Microsoft Excel & Word, WordPress Block Editor, Canva.</td>
                     </tr>
                     <tr>
                         <td><strong>Business & Sales</strong></td>
@@ -73,22 +91,66 @@
                         <td><strong>Soft Skills & Presentation</strong></td>
                         <td>Public Speaking, Technical Presentations, Communication & Pitching.
                             <br>
-                            Delivered a keynote presentation on "The Role of Web Developers in Digital Transformation," highlighting modern web technologies and digital solutions.</td>
+                            Presented "The Role of Web Developers in Digital Transformation" at ELITE.Org (October 2026).</td>
                     </tr>
                 </tbody>
             </table>
+        </section>
 
-            <div class="grid">
+        <section id="experience">
+            <h2 class="section-title">Experience & Education</h2>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <span class="timeline-date">Aug 2026 – Oct 2026</span>
+                    <h3>Web Development Intern</h3>
+                    <p class="timeline-org">ELITE.Org</p>
+                    <p>Completed an 8-week internship practicing responsive design layouts and modern front-end workflows. Presented "The Role of Web Developers in Digital Transformation" (October 18, 2026).</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">Aug 2026 – Sep 2026</span>
+                    <h3>Front-End Web Development Training (Task-Based)</h3>
+                    <p class="timeline-org">Oasis Infobyte</p>
+                    <p>Completed hands-on front-end tasks building interactive components with clean, structured code.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">2025 – Present</span>
+                    <h3>Independent Web Developer (Personal Projects)</h3>
+                    <p class="timeline-org">Self-Directed</p>
+                    <p>Designed, built, and deployed 15+ responsive websites and web apps, and wrote Python scripts for basic automation.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">2025 – Present</span>
+                    <h3>Freelance Sales & Marketing Moderator</h3>
+                    <p class="timeline-org">Freelance</p>
+                    <p>Managed social media platforms and customer inquiry workflows.</p>
+                </div>
+            </div>
+
+            <div class="grid edu-grid">
                 <div class="card">
                     <div>
-                        <h3>Certified Credentials</h3>
+                        <h3>Education</h3>
                         <ul>
-                            <li><strong>Cybersecurity Training</strong> – Ministry of Higher Education</li>
-                            <li><strong>Graphics & Multimedia Training</strong> – Ministry of Higher Education</li>
-                            <li><strong>Web Development & Python Courses</strong> – Ministry of Youth & Sports</li>
-                            <li><strong>Front-End Web Design Course:</strong> HTML & CSS</li>
-                            <li><strong>Front-End Web Development Training</strong> - Oasis Infobyte</li>
-                            <li><strong>Web Development Training</strong> - ELITE.Org</li>
+                            <li><strong>Bachelor of Information Systems</strong> – Cairo University (2024 – Expected 2028)</li>
+                            <li><strong>Full-Stack Backend Development Program</strong> – Roya Pay (Accepted, starting December 2026)</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div>
+                        <h3>Certifications</h3>
+                        <ul>
+                            <li><strong>Web Development Internship Certificate</strong> – ELITE.Org (October 2026)</li>
+                            <li><strong>Presenter Badge, Web Development Elitean</strong> – ELITE.Org (October 2026)</li>
+                            <li><strong>Frontend Development Course</strong> – CodeKody (2026)</li>
+                            <li><strong>Web Development (HTML/CSS) & Python</strong> – Ministry of Youth & Sports (2025)</li>
+                            <li><strong>Cybersecurity & Graphics Training</strong> – Ministry of Higher Education (2025)</li>
+                            <li><strong>Microsoft Office Training: Excel & Word</strong> (2025)</li>
                         </ul>
                     </div>
                 </div>
@@ -96,67 +158,97 @@
         </section>
 
         <section id="project">
-            <h2 class="section-title">My Projects (Hosted on GitHub)</h2>
+            <h2 class="section-title">Featured Projects</h2>
             <div class="grid">
 
-                <div class="card">
+                <div class="card featured">
                     <a class="card-img-link" href="https://mariam-mousa223.github.io/ELITE-Task5/" target="_blank" rel="noopener" aria-label="Open JobSphere - Job Portal Web App">
                         <img src="images/projects/jobsphere.jpg" alt="JobSphere - Job Portal Web App preview" loading="lazy" width="640" height="400">
                     </a>
                     <h3>JobSphere - Job Portal Web App</h3>
                     <p>A multi-page React web application with client-side routing, live API data fetching, loading UI states, search/filter functionality, and dynamic job listing.</p>
-                    <span class="tech-tag">React.js</span><span class="tech-tag">React Router</span><span class="tech-tag">REST API</span><span class="tech-tag">JavaScript</span>
+                    <div class="tags"><span class="tech-tag">React.js</span><span class="tech-tag">React Router</span><span class="tech-tag">REST API</span><span class="tech-tag">JavaScript</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/ELITE-Task5/">View Project &rarr;</a>
                 </div>
 
-                <div class="card">
+                <div class="card featured">
                     <a class="card-img-link" href="https://mariam-mousa223.github.io/Firebase-Web-App/" target="_blank" rel="noopener" aria-label="Open Firebase Web App">
                         <img src="images/projects/firebase-app.jpg" alt="Firebase Web App preview" loading="lazy" width="640" height="400">
                     </a>
                     <h3>Firebase Web App</h3>
                     <p>A multi-page dynamic web application featuring user authentication (Sign In / Sign Up) via Firebase, protected dashboard routes, and CRUD task management with Firestore sync.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">Firebase Auth</span><span class="tech-tag">Firestore</span>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">Firebase Auth</span><span class="tech-tag">Firestore</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/Firebase-Web-App/">View Project &rarr;</a>
                 </div>
 
-                <div class="card">
+                <div class="card featured">
                     <a class="card-img-link" href="https://fashionstore1903.wordpress.com" target="_blank" rel="noopener" aria-label="Open Velora Fashion Store">
                         <img src="images/projects/velora.jpg" alt="Velora Fashion Store preview" loading="lazy" width="640" height="400">
                     </a>
                     <h3>Velora Fashion Store</h3>
-                    <p>A full-fledged WordPress E-commerce platform for woman's fashion featuring custom branding, dynamic shop pages with WhatsApp ordering, an About Us page, a Contact form, and an SEO-optimized Blog section.</p>
-                    <span class="tech-tag">WordPress</span><span class="tech-tag">E-commerce</span><span class="tech-tag">Branding & Logo</span><span class="tech-tag">SEO Optimization</span>
+                    <p>A full-fledged WordPress E-commerce platform for women's fashion featuring custom branding, dynamic shop pages with WhatsApp ordering, an About Us page, a Contact form, and an SEO-optimized Blog section.</p>
+                    <div class="tags"><span class="tech-tag">WordPress</span><span class="tech-tag">E-commerce</span><span class="tech-tag">Branding & Logo</span><span class="tech-tag">SEO Optimization</span></div>
                     <a class="btn" href="https://fashionstore1903.wordpress.com">View Project &rarr;</a>
                 </div>
 
-                <div class="card">
+                <div class="card featured">
                     <a class="card-img-link" href="https://mariam-mousa223.github.io/BookMark/" target="_blank" rel="noopener" aria-label="Open Bookmark Hub">
                         <img src="images/projects/bookmark-hub.jpg" alt="Bookmark Hub preview" loading="lazy" width="640" height="400">
                     </a>
                     <h3>Bookmark Hub</h3>
                     <p>A smart bookmark manager featuring keyboard shortcuts (Ctrl+Enter to save, Esc to cancel, / to search), custom tags, and search/filtering options.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">DOM Manipulation</span>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">DOM Manipulation</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/BookMark/">View Project &rarr;</a>
                 </div>
 
-                <div class="card">
+                <div class="card featured">
                     <a class="card-img-link" href="https://mariam-mousa223.github.io/Sales-Analytics-Dashboard/" target="_blank" rel="noopener" aria-label="Open Sales Analytics Dashboard">
                         <img src="images/projects/dashboard.jpg" alt="Sales Analytics Dashboard preview" loading="lazy" width="640" height="400">
                     </a>
                     <h3>Sales Analytics Dashboard</h3>
                     <p>Interactive analytics dashboard showcasing sales dataset metrics, revenue breakdown, and Pandas integration.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">Data Analytics</span>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">Data Analytics</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/Sales-Analytics-Dashboard/">View Project &rarr;</a>
                 </div>
 
-                <div class="card">
+                <div class="card featured">
                     <a class="card-img-link" href="https://mariam-mousa223.github.io/Ras-El-Hekma-Project./" target="_blank" rel="noopener" aria-label="Open Ras El Hekma - Responsive Tourism Website">
                         <img src="images/projects/ras-el-hekma.jpg" alt="Ras El Hekma - Responsive Tourism Website preview" loading="lazy" width="640" height="400">
                     </a>
                     <h3>Ras El Hekma - Responsive Tourism Website</h3>
                     <p>A multi-page responsive website recreating the Ras El Hekma platform featuring modern layouts, custom navigation, and structured content sections.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">Flexbox</span><span class="tech-tag">Responsive</span>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">Flexbox</span><span class="tech-tag">Responsive</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/Ras-El-Hekma-Project./">View Project &rarr;</a>
+                </div>
+
+                <div class="card">
+                    <a class="card-img-link" href="https://mariam-mousa223.github.io/Daily-Task-Manager/" target="_blank" rel="noopener" aria-label="Open Daily Task Manager">
+                        <img src="images/projects/task-manager.jpg" alt="Daily Task Manager preview" loading="lazy" width="640" height="400">
+                    </a>
+                    <h3>Daily Task Manager</h3>
+                    <p>Responsive web app for adding and tracking pending and completed daily tasks in real-time.</p>
+                    <div class="tags"><span class="tech-tag">JavaScript</span><span class="tech-tag">CSS3</span><span class="tech-tag">DOM</span></div>
+                    <a class="btn" href="https://mariam-mousa223.github.io/Daily-Task-Manager/">View Project &rarr;</a>
+                </div>
+
+                <div class="card">
+                    <a class="card-img-link" href="https://mariam-mousa223.github.io/Login-Authentication-UI/" target="_blank" rel="noopener" aria-label="Open Login &amp; Authentication UI">
+                        <img src="images/projects/login-ui.jpg" alt="Login &amp; Authentication UI preview" loading="lazy" width="640" height="400">
+                    </a>
+                    <h3>Login & Authentication UI</h3>
+                    <p>Clean authentication interface with smooth tab switches between Login and Register forms.</p>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span></div>
+                    <a class="btn" href="https://mariam-mousa223.github.io/Login-Authentication-UI/">View Project &rarr;</a>
+                </div>
+
+                <div class="card">
+                    <a class="card-img-link" href="https://mariam-mousa223.github.io/Temperature-Converter/" target="_blank" rel="noopener" aria-label="Open Temperature Converter Tool">
+                        <img src="images/projects/temperature.jpg" alt="Temperature Converter Tool preview" loading="lazy" width="640" height="400">
+                    </a>
+                    <h3>Temperature Converter Tool</h3>
+                    <p>Dynamic utility for instant conversion between Celsius, Fahrenheit, and Kelvin units.</p>
+                    <div class="tags"><span class="tech-tag">JavaScript</span><span class="tech-tag">CSS3</span></div>
+                    <a class="btn" href="https://mariam-mousa223.github.io/Temperature-Converter/">View Project &rarr;</a>
                 </div>
 
                 <div class="card">
@@ -165,7 +257,7 @@
                     </a>
                     <h3>Content Idea Manager</h3>
                     <p>A content organisation tool to add, edit, and delete ideas with content type tagging (Video, Blog, Post), status tracking (Draft, Published, Archived), and localStorage sync.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">localStorage</span>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">localStorage</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/Content-Idea-Manager/">View Project &rarr;</a>
                 </div>
 
@@ -175,7 +267,7 @@
                     </a>
                     <h3>Mood Journal App</h3>
                     <p>A daily mood tracker allowing users to log entries (scale 1-5 with notes), edit/delete past entries, filter by mood level, and persist data in localStorage.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">LocalStorage</span>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">LocalStorage</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/Mood-Journal/">View Project &rarr;</a>
                 </div>
 
@@ -185,18 +277,8 @@
                     </a>
                     <h3>Breathing Exercise Timer</h3>
                     <p>An interactive timer guiding users through breathing cycles (inhale, hold, exhale) with visual animations, custom cycle durations, and spacebar controls.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">State Logic</span>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span><span class="tech-tag">State Logic</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/Breathing-Timer/">View Project &rarr;</a>
-                </div>
-
-                <div class="card">
-                    <a class="card-img-link" href="https://mariam-mousa223.github.io/Daily-Task-Manager/" target="_blank" rel="noopener" aria-label="Open Daily Task Manager">
-                        <img src="images/projects/task-manager.jpg" alt="Daily Task Manager preview" loading="lazy" width="640" height="400">
-                    </a>
-                    <h3>Daily Task Manager</h3>
-                    <p>Responsive web app for adding and tracking pending and completed daily tasks in real-time.</p>
-                    <span class="tech-tag">JavaScript</span><span class="tech-tag">CSS3</span><span class="tech-tag">DOM</span>
-                    <a class="btn" href="https://mariam-mousa223.github.io/Daily-Task-Manager/">View Project &rarr;</a>
                 </div>
 
                 <div class="card">
@@ -205,7 +287,7 @@
                     </a>
                     <h3>SecureShield - Cybersecurity Landing Page</h3>
                     <p>A sleek, modern dark-themed landing page designed for a cybersecurity agency with consultation audit form.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">Cybersecurity</span>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">Cybersecurity</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/Landing-Page/">View Project &rarr;</a>
                 </div>
 
@@ -215,7 +297,7 @@
                     </a>
                     <h3>NovaStyle - E-commerce Product Page</h3>
                     <p>A clean, modern product page featuring custom styling, product pricing, ratings, and responsive layout.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">E-Commerce</span>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">E-Commerce</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/Product-Page/">View Project &rarr;</a>
                 </div>
 
@@ -225,28 +307,8 @@
                     </a>
                     <h3>EdTech Landing Page</h3>
                     <p>A responsive landing page for an educational platform featuring modern hero section, clean navigation, and call-to-action buttons.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">Responsive</span>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">Responsive</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/EdTech-Landing-Page/">View Project &rarr;</a>
-                </div>
-
-                <div class="card">
-                    <a class="card-img-link" href="https://mariam-mousa223.github.io/Login-Authentication-UI/" target="_blank" rel="noopener" aria-label="Open Login &amp; Authentication UI">
-                        <img src="images/projects/login-ui.jpg" alt="Login &amp; Authentication UI preview" loading="lazy" width="640" height="400">
-                    </a>
-                    <h3>Login & Authentication UI</h3>
-                    <p>Clean authentication interface with smooth tab switches between Login and Register forms.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">JavaScript</span>
-                    <a class="btn" href="https://mariam-mousa223.github.io/Login-Authentication-UI/">View Project &rarr;</a>
-                </div>
-
-                <div class="card">
-                    <a class="card-img-link" href="https://mariam-mousa223.github.io/Portfolio/" target="_blank" rel="noopener" aria-label="Open Personal Portfolio Website">
-                        <img src="images/projects/portfolio.jpg" alt="Personal Portfolio Website preview" loading="lazy" width="640" height="400">
-                    </a>
-                    <h3>Personal Portfolio Website</h3>
-                    <p>A professional, responsive portfolio built from scratch using HTML5 and CSS3 to showcase technical skills and projects.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">Responsive</span>
-                    <a class="btn" href="https://mariam-mousa223.github.io/Portfolio/">View Project &rarr;</a>
                 </div>
 
                 <div class="card">
@@ -255,18 +317,8 @@
                     </a>
                     <h3>Interactive Calculator</h3>
                     <p>Dark-themed web calculator built with JavaScript logic to perform instant mathematical operations.</p>
-                    <span class="tech-tag">JavaScript</span><span class="tech-tag">CSS3</span><span class="tech-tag">HTML5</span>
+                    <div class="tags"><span class="tech-tag">JavaScript</span><span class="tech-tag">CSS3</span><span class="tech-tag">HTML5</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/Calculator-Project/">View Project &rarr;</a>
-                </div>
-
-                <div class="card">
-                    <a class="card-img-link" href="https://mariam-mousa223.github.io/Temperature-Converter/" target="_blank" rel="noopener" aria-label="Open Temperature Converter Tool">
-                        <img src="images/projects/temperature.jpg" alt="Temperature Converter Tool preview" loading="lazy" width="640" height="400">
-                    </a>
-                    <h3>Temperature Converter Tool</h3>
-                    <p>Dynamic utility for instant conversion between Celsius, Fahrenheit, and Kelvin units.</p>
-                    <span class="tech-tag">JavaScript</span><span class="tech-tag">CSS3</span>
-                    <a class="btn" href="https://mariam-mousa223.github.io/Temperature-Converter/">View Project &rarr;</a>
                 </div>
 
                 <div class="card">
@@ -275,8 +327,18 @@
                     </a>
                     <h3>Dr. Ahmed Zewail Tribute Page</h3>
                     <p>A respectful memorial page highlighting achievements and legacy of Dr. Ahmed Zewail.</p>
-                    <span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span></div>
                     <a class="btn" href="https://mariam-mousa223.github.io/Tribute-Page/">View Project &rarr;</a>
+                </div>
+
+                <div class="card">
+                    <a class="card-img-link" href="https://mariam-mousa223.github.io/Portfolio/" target="_blank" rel="noopener" aria-label="Open Personal Portfolio Website">
+                        <img src="images/projects/portfolio.jpg" alt="Personal Portfolio Website preview" loading="lazy" width="640" height="400">
+                    </a>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A professional, responsive portfolio built from scratch using HTML5 and CSS3 to showcase technical skills and projects.</p>
+                    <div class="tags"><span class="tech-tag">HTML5</span><span class="tech-tag">CSS3</span><span class="tech-tag">Responsive</span></div>
+                    <a class="btn" href="https://mariam-mousa223.github.io/Portfolio/">View Project &rarr;</a>
                 </div>
 
             </div>
@@ -284,17 +346,24 @@
 
         <section id="contact">
             <h2 class="section-title">Get In Touch</h2>
-            <div class="card" style="margin-top: 20px;">
-                <p><strong>Name:</strong> <span class="contact-link">Mariam Mousa</span></p>
-                <p><strong>Email:</strong> <a href="mailto:mariammosa223@gmail.com" class="contact-link">mariammosa223@gmail.com</a></p>
-                <p><strong>GitHub Profile:</strong> <a href="https://github.com/Mariam-Mousa223" target="_blank" class="contact-link">https://github.com/Mariam-Mousa223</a></p>
-                <p><strong>LinkedIn Profile:</strong> <a href="https://www.linkedin.com/in/mariam-mousa-0722b2415" target="_blank" class="contact-link">https://www.linkedin.com/in/mariam-mousa-0722b2415</a></p>
+            <div class="card contact-card">
+                <p class="contact-intro">Interested in working together? Send me a message or connect with me on LinkedIn.</p>
+                <div class="contact-buttons">
+                    <a class="btn-solid" href="mailto:mariammosa223@gmail.com">Email Me</a>
+                    <a class="btn-outline" href="https://www.linkedin.com/in/mariam-mousa-0722b2415" target="_blank" rel="noopener">LinkedIn</a>
+                    <a class="btn-outline" href="https://github.com/Mariam-Mousa223" target="_blank" rel="noopener">GitHub</a>
+                    <a class="btn-outline" href="Mariam-Mousa-CV.pdf" download>Download CV</a>
+                </div>
+                <p class="contact-email">mariammosa223@gmail.com</p>
             </div>
         </section>
 
     </div>
 
+    <footer class="site-footer">
+        <p>&copy; 2026 Mariam Mousa. All rights reserved.</p>
+    </footer>
+
     <script src="Portfolio.js"></script>
 </body>
 </html>
-<!-- update -->
